@@ -1,4 +1,12 @@
-provider "aws"{
- region ="ap-southeast-2"
- profile ="default"
+provider "aws" {
+  region  = "ap-southeast-2"
+  profile = "default"
 }
+module "server-1" {
+  source = ".//module-1"
+}
+module "server-2" {
+  source = ".//module-2"
+
+}
+
